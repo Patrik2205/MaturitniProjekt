@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packages>
+  <global>
+    <usePkgCfgPar>true</usePkgCfgPar>
+    <cfgParamGlobal>--prefix="/opt/smartgrid" --with-project-name=SG --with-machine-name=CTRL</cfgParamGlobal>
+    <prefix>/opt/smartgrid</prefix>
+    <projectName>SG</projectName>
+    <machineName>CTRL</machineName>
+  </global>
+  <package name="libcore" type="git" repository="/projects/core/libcore" mark="9c65e07c7f35b82e3b690e7dc0107b1809cd405f" markDate="Thu, 16 Jan 2025 08:40:00 +0100" flags="" cfgPar=""/>
+  <package name="libconfig" type="git" repository="/projects/core/libconfig" mark="e37b1021352231690a3d875f55918cce305c81c4" markDate="Thu, 16 Jan 2025 08:38:00 +0100" flags="" cfgPar=""/>
+  <package name="libutils" type="git" repository="/projects/core/libutils" mark="e4cfab600b1dc6a77075c7916499d67c9c56d22b" markDate="Thu, 16 Jan 2025 08:36:00 +0100" flags="" cfgPar=""/>
+  <package name="libnetwork" type="git" repository="/projects/network/libnetwork" mark="ab6cf380654431d687c761fdcd206c0403098c65" markDate="Thu, 16 Jan 2025 08:34:00 +0100" flags="" cfgPar=""/>
+  <package name="libprotocol" type="git" repository="/projects/network/libprotocol" mark="91805bab9b599fe55d5a75b663ad0ce03f166bba" markDate="Thu, 16 Jan 2025 08:32:00 +0100" flags="" cfgPar=""/>
+  <package name="libcrypto" type="git" repository="/projects/security/libcrypto" mark="9be4644962288a7af9a973d5d749562325492b72" markDate="Thu, 16 Jan 2025 08:30:00 +0100" flags="" cfgPar=""/>
+  <package name="libauth" type="git" repository="/projects/security/libauth" mark="7de61b3f3b7c0d3767f38a5f702baefce488825a" markDate="Thu, 16 Jan 2025 08:28:00 +0100" flags="" cfgPar=""/>
+  <package name="boot-scripts" type="git" repository="/projects/system/boot-scripts" mark="123" markDate="Thu, 19 Mar 2026 17:22:07 GMT" flags="" cfgPar=""/>
+  <package name="system-monitor" type="git" repository="/projects/system/system-monitor" mark="204e27c54cb601b38945379ff4e641892380fad7" markDate="Thu, 16 Jan 2025 08:24:00 +0100" flags="" cfgPar=""/>
+  <package name="firmware-updater" type="git" repository="/projects/system/firmware-updater" mark="e39c754e2b7d3764be938a2a73c6f12189237325" markDate="Thu, 16 Jan 2025 08:22:00 +0100" flags="" cfgPar=""/>
+  <package name="watchdog" type="git" repository="/projects/system/watchdog" mark="42e95d9337ddd0580117c7b587a303abcdbd9daf" markDate="Thu, 16 Jan 2025 09:00:00 +0100" flags="" cfgPar=""/>
+  <package name="log-collector" type="git" repository="/projects/system/log-collector" mark="8fc4e1c11bc543611a9c3507cbe7d94976798d20" markDate="Thu, 16 Jan 2025 08:58:00 +0100" flags="" cfgPar=""/>
+  <package name="mqtt-client" type="git" repository="/projects/communication/mqtt-client" mark="036dba054c91b9203489c69243e94c15869db211" markDate="Thu, 16 Jan 2025 08:56:00 +0100" flags="" cfgPar=""/>
+  <package name="coap-server" type="git" repository="/projects/communication/coap-server" mark="7ffc39e04d989629a15d0f36dea224fc4ce005ed" markDate="Thu, 16 Jan 2025 08:54:00 +0100" flags="" cfgPar=""/>
+  <package name="http-gateway" type="git" repository="/projects/communication/http-gateway" mark="1f8a1b07373d5bbc971b8c7e303f0cbbf9ad8dac" markDate="Thu, 16 Jan 2025 08:52:00 +0100" flags="" cfgPar=""/>
+  <package name="websocket-bridge" type="git" repository="/projects/communication/websocket-bridge" mark="b4899036f75a03a92700e8d8989acd09a5117ba8" markDate="Thu, 16 Jan 2025 08:50:00 +0100" flags="" cfgPar=""/>
+  <package name="modbus-driver" type="git" repository="/projects/drivers/modbus-driver" mark="3a52199a5555ccec06e98f656518d6d2c4a838e4" markDate="Thu, 16 Jan 2025 08:48:00 +0100" flags="" cfgPar=""/>
+  <package name="serial-comm" type="git" repository="/projects/drivers/serial-comm" mark="13de811f5cd87e15db71d4c356fddef900043282" markDate="Thu, 16 Jan 2025 08:46:00 +0100" flags="" cfgPar=""/>
+  <package name="data-collector" type="git" repository="/projects/applications/data-collector" mark="d91a2f016419ad77490243bd13f45b05991d2a1c" markDate="Thu, 16 Jan 2025 08:44:00 +0100" flags="" cfgPar=""/>
+  <package name="alert-engine" type="git" repository="/projects/applications/alert-engine" mark="e9af19713eb9d00e693fccd50120eabaef76fcc8" markDate="Thu, 16 Jan 2025 08:42:00 +0100" flags="" cfgPar=""/>
+  <package name="dashboard-server" type="git" repository="/projects/applications/dashboard-server" mark="b1f30d7272bfd0ba9ce544fba7009d2fd2726826" markDate="Thu, 16 Jan 2025 08:40:00 +0100" flags="" cfgPar=""/>
+  <package name="analytics-engine" type="git" repository="/projects/applications/analytics-engine" mark="7d9dbfb9b3e8967cc9e50ec55be26b74e78816d3" markDate="Thu, 16 Jan 2025 08:38:00 +0100" flags="" cfgPar=""/>
+  <package name="report-generator" type="git" repository="/projects/applications/report-generator" mark="dd15a010bfb64d403d2d5509e33748bb28782bde" markDate="Thu, 16 Jan 2025 08:36:00 +0100" flags="" cfgPar=""/>
+  <package name="scheduler" type="git" repository="/projects/applications/scheduler" mark="ce40f4f16d8200750309d22c3688f2626ce64da0" markDate="Thu, 16 Jan 2025 08:34:00 +0100" flags="" cfgPar=""/>
+  <package name="db-core" type="git" repository="/projects/database/db-core" mark="3029f9c331395ed30d6ae100d2c108b714049fd0" markDate="Thu, 16 Jan 2025 08:32:00 +0100" flags="" cfgPar=""/>
+  <package name="db-migrations" type="git" repository="/projects/database/db-migrations" mark="744f5288ef70870e86630f3d7e49176e9a070dba" markDate="Thu, 16 Jan 2025 08:30:00 +0100" flags="" cfgPar=""/>
+  <package name="cache-layer" type="git" repository="/projects/database/cache-layer" mark="9f94dcebfeadf65fda72868f7429fcd7ac095f34" markDate="Thu, 16 Jan 2025 08:28:00 +0100" flags="" cfgPar=""/>
+  <package name="edge-compute" type="git" repository="/projects/applications/edge-compute" mark="9c68530064c882a62b71e3d7371c5a691484f272" markDate="Thu, 16 Jan 2025 08:26:00 +0100" flags="" cfgPar=""/>
+  <package name="ml-inference" type="git" repository="/projects/applications/ml-inference" mark="f51d83a2bed203b54465f151fc44c47729d83351" markDate="Thu, 16 Jan 2025 08:24:00 +0100" flags="" cfgPar=""/>
+  <package name="ota-manager" type="git" repository="/projects/system/ota-manager" mark="1aa573658f0dbe35afecc48d26967460b19e6dd4" markDate="Thu, 16 Jan 2025 08:22:00 +0100" flags="" cfgPar=""/>
+</packages>

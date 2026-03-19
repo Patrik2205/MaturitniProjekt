@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packages>
+  <global>
+    <usePkgCfgPar>true</usePkgCfgPar>
+    <cfgParamGlobal>--prefix="/opt/smartgrid" --with-project-name=SG --with-machine-name=GTWY</cfgParamGlobal>
+    <prefix>/opt/smartgrid</prefix>
+    <projectName>SG</projectName>
+    <machineName>GTWY</machineName>
+  </global>
+  <package name="libcore" type="git" repository="/projects/core/libcore" mark="421240617d2511db179e3356515ba853f426ed4e" markDate="Thu, 16 Jan 2025 08:40:00 +0100" flags="" cfgPar=""/>
+  <package name="libconfig" type="git" repository="/projects/core/libconfig" mark="f29ea2a2db65f51cfe3e49e2f2f3b36f05a1f13e" markDate="Thu, 16 Jan 2025 08:38:00 +0100" flags="" cfgPar=""/>
+  <package name="libutils" type="git" repository="/projects/core/libutils" mark="1d2bad3ae7bf3fa1bc85df61dfdf72b57193a8e0" markDate="Thu, 16 Jan 2025 08:36:00 +0100" flags="" cfgPar=""/>
+  <package name="libnetwork" type="git" repository="/projects/network/libnetwork" mark="c88b5d8d9c81d65017c8b19daad3d30d6e9cd030" markDate="Thu, 16 Jan 2025 08:34:00 +0100" flags="" cfgPar=""/>
+  <package name="libprotocol" type="git" repository="/projects/network/libprotocol" mark="0fe8d9bb9fc897a29e084f03c6c523c87acf11b0" markDate="Thu, 16 Jan 2025 08:32:00 +0100" flags="" cfgPar=""/>
+  <package name="libcrypto" type="git" repository="/projects/security/libcrypto" mark="245aa95998c9ee1b1b1b41e1b0379ae899dcbe9c" markDate="Thu, 16 Jan 2025 08:30:00 +0100" flags="" cfgPar=""/>
+  <package name="libauth" type="git" repository="/projects/security/libauth" mark="ad349f0882e030845e9a8479d9291cf4716f5e8a" markDate="Thu, 16 Jan 2025 08:28:00 +0100" flags="" cfgPar=""/>
+  <package name="boot-scripts" type="git" repository="/projects/system/boot-scripts" mark="72a923ea2e3c2d941501e3b4e88c45e411b06bb0" markDate="Thu, 16 Jan 2025 08:26:00 +0100" flags="" cfgPar=""/>
+  <package name="system-monitor" type="git" repository="/projects/system/system-monitor" mark="c0119704d17614c7d9f2df0e0ee84efceababbb6" markDate="Thu, 16 Jan 2025 08:24:00 +0100" flags="" cfgPar=""/>
+  <package name="firmware-updater" type="git" repository="/projects/system/firmware-updater" mark="cf6a5fc31f5596ad6841aed5ee7816f6ade7a465" markDate="Thu, 16 Jan 2025 08:22:00 +0100" flags="" cfgPar=""/>
+  <package name="watchdog" type="git" repository="/projects/system/watchdog" mark="f0520440c616402a8ba8b06ea5fb1396859031c0" markDate="Thu, 16 Jan 2025 09:00:00 +0100" flags="" cfgPar=""/>
+  <package name="log-collector" type="git" repository="/projects/system/log-collector" mark="7cc61bf969fcada6f88c8aa18c6ccf47da72a642" markDate="Thu, 16 Jan 2025 08:58:00 +0100" flags="" cfgPar=""/>
+  <package name="mqtt-client" type="git" repository="/projects/communication/mqtt-client" mark="0c7660f9590d0034a463f0cc5cd62494af8a43a6" markDate="Thu, 16 Jan 2025 08:56:00 +0100" flags="" cfgPar=""/>
+  <package name="coap-server" type="git" repository="/projects/communication/coap-server" mark="595051c7c790ac7828115088a508efa20aa0abb1" markDate="Thu, 16 Jan 2025 08:54:00 +0100" flags="" cfgPar=""/>
+  <package name="http-gateway" type="git" repository="/projects/communication/http-gateway" mark="b2c5a236bd7baf329cb83b54654e63737336ef3e" markDate="Thu, 16 Jan 2025 08:52:00 +0100" flags="" cfgPar=""/>
+  <package name="websocket-bridge" type="git" repository="/projects/communication/websocket-bridge" mark="cfe9cb1657e8c3f64b6531c69fbcf9fb89747df7" markDate="Thu, 16 Jan 2025 08:50:00 +0100" flags="" cfgPar=""/>
+  <package name="modbus-driver" type="git" repository="/projects/drivers/modbus-driver" mark="813e4edb03da8efa7404ef0c7961ef1917c9d80b" markDate="Thu, 16 Jan 2025 08:48:00 +0100" flags="" cfgPar=""/>
+  <package name="serial-comm" type="git" repository="/projects/drivers/serial-comm" mark="cba31c718d8e68bbd205b12bd655d03f96a8e296" markDate="Thu, 16 Jan 2025 08:46:00 +0100" flags="" cfgPar=""/>
+  <package name="db-core" type="git" repository="/projects/database/db-core" mark="2e06d1ff44dc5e8e1e3a5e8ec50a3e16191503fd" markDate="Thu, 16 Jan 2025 08:44:00 +0100" flags="" cfgPar=""/>
+  <package name="db-migrations" type="git" repository="/projects/database/db-migrations" mark="f4527477ecd73c2c6f3e194f67ede88f52217dbb" markDate="Thu, 16 Jan 2025 08:42:00 +0100" flags="" cfgPar=""/>
+  <package name="cache-layer" type="git" repository="/projects/database/cache-layer" mark="186a8eb7072989459b917dea979eaecfaba12fb4" markDate="Thu, 16 Jan 2025 08:40:00 +0100" flags="" cfgPar=""/>
+  <package name="edge-compute" type="git" repository="/projects/applications/edge-compute" mark="482006f8def3630788a49a9f569f173bb1247943" markDate="Thu, 16 Jan 2025 08:38:00 +0100" flags="" cfgPar=""/>
+  <package name="ml-inference" type="git" repository="/projects/applications/ml-inference" mark="f35dd286ce3c388a9ed970444789090b60560474" markDate="Thu, 16 Jan 2025 08:36:00 +0100" flags="" cfgPar=""/>
+</packages>

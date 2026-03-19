@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packages>
+  <global>
+    <usePkgCfgPar>true</usePkgCfgPar>
+    <cfgParamGlobal>--prefix="/opt/smartgrid" --with-project-name=SG --with-machine-name=CTRL</cfgParamGlobal>
+    <prefix>/opt/smartgrid</prefix>
+    <projectName>SG</projectName>
+    <machineName>CTRL</machineName>
+  </global>
+  <package name="libcore" type="git" repository="/projects/core/libcore" mark="e1738de3a2edef848abe6981f831a8674e72b587" markDate="Thu, 16 Jan 2025 11:00:00 +0100" flags="" cfgPar=""/>
+  <package name="libconfig" type="git" repository="/projects/core/libconfig" mark="f8b4b5cdfc505e29a38980434c14a9cf2ee80536" markDate="Thu, 16 Jan 2025 08:00:00 +0100" flags="" cfgPar=""/>
+  <package name="libutils" type="git" repository="/projects/core/libutils" mark="5e99f4611243e39021a56d17c649b918a8cbf6d4" markDate="Thu, 16 Jan 2025 05:00:00 +0100" flags="" cfgPar=""/>
+  <package name="libnetwork" type="git" repository="/projects/network/libnetwork" mark="c7dc4c65c3c94f32f2c16b86453e37dcac89ce7d" markDate="Thu, 16 Jan 2025 02:00:00 +0100" flags="" cfgPar=""/>
+  <package name="libprotocol" type="git" repository="/projects/network/libprotocol" mark="f8972353a7635c954f19db0b3ac9af2c6d7facca" markDate="Wed, 15 Jan 2025 23:00:00 +0100" flags="" cfgPar=""/>
+  <package name="libcrypto" type="git" repository="/projects/security/libcrypto" mark="e0dcd2b6c9fa19e338abee55709ba3101deabd91" markDate="Wed, 15 Jan 2025 20:00:00 +0100" flags="" cfgPar=""/>
+  <package name="libauth" type="git" repository="/projects/security/libauth" mark="bc1dcd60a78223a290de0c24ade2fd246a9b85b5" markDate="Wed, 15 Jan 2025 17:00:00 +0100" flags="" cfgPar=""/>
+  <package name="boot-scripts" type="git" repository="/projects/system/boot-scripts" mark="985d3c47c8244ef8e7af8f6f0d79a3a89f5b0dd3" markDate="Wed, 15 Jan 2025 14:00:00 +0100" flags="" cfgPar=""/>
+  <package name="system-monitor" type="git" repository="/projects/system/system-monitor" mark="c9557f91784125d3ae4f32b8216d0309c317ec36" markDate="Wed, 15 Jan 2025 11:00:00 +0100" flags="" cfgPar=""/>
+  <package name="firmware-updater" type="git" repository="/projects/system/firmware-updater" mark="e9343107232ac3e63ec3a9834166a6966761da98" markDate="Tue, 11 Feb 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="watchdog" type="git" repository="/projects/system/watchdog" mark="2a55f9fc4ba6bb07417cc7c13df68120073a68a8" markDate="Fri, 14 Feb 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="log-collector" type="git" repository="/projects/system/log-collector" mark="ef09f38b8667b188751b8d12da2f37064946d429" markDate="Mon, 17 Feb 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="mqtt-client" type="git" repository="/projects/communication/mqtt-client" mark="7d93aef5af0562f7d4d602dd28ef490f6886279e" markDate="Thu, 20 Feb 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="coap-server" type="git" repository="/projects/communication/coap-server" mark="2ca417e3fb0db341a427742c6d711722769eb141" markDate="Sun, 23 Feb 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="http-gateway" type="git" repository="/projects/communication/http-gateway" mark="3cc1fe0e5b916a362f4f4b92a34f9eb80ba64f89" markDate="Wed, 26 Feb 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="websocket-bridge" type="git" repository="/projects/communication/websocket-bridge" mark="4206f9f7c5099262fd44d5691d9d0c8bdabd435b" markDate="Sat, 01 Mar 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="modbus-driver" type="git" repository="/projects/drivers/modbus-driver" mark="054b7c4761422c255ce1179599040ede46070250" markDate="Tue, 04 Mar 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="serial-comm" type="git" repository="/projects/drivers/serial-comm" mark="ae7567083ba8c564dae787885e87ff5224f7270c" markDate="Fri, 07 Mar 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="data-collector" type="git" repository="/projects/applications/data-collector" mark="0f79bfa7bc7f01cca2f38c0b681999e2c4ff9f63" markDate="Mon, 10 Mar 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="alert-engine" type="git" repository="/projects/applications/alert-engine" mark="5772c16370347815bff0164fd8a81e8ef88b25ee" markDate="Thu, 13 Mar 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="dashboard-server" type="git" repository="/projects/applications/dashboard-server" mark="7a1a9125d12b0d5ade07c4fb623f4e129aee533b" markDate="Sun, 16 Mar 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="analytics-engine" type="git" repository="/projects/applications/analytics-engine" mark="c8f021a20bf2998846cb7ccd8cc4968772bd483d" markDate="Wed, 19 Mar 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="report-generator" type="git" repository="/projects/applications/report-generator" mark="13e8685b02405fbb367c0060ad3f1b88800ff350" markDate="Sat, 22 Mar 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="scheduler" type="git" repository="/projects/applications/scheduler" mark="427482753e3359cfc459ce6c1a6012c05fd953a3" markDate="Tue, 25 Mar 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="db-core" type="git" repository="/projects/database/db-core" mark="614b8272e15a0a9e42dd90281aead1617a4ce35c" markDate="Fri, 28 Mar 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="db-migrations" type="git" repository="/projects/database/db-migrations" mark="6df1ddebc025e1537ea57bb5e709cd842e5ab2fa" markDate="Mon, 31 Mar 2025 10:00:00 +0200" flags="" cfgPar=""/>
+  <package name="cache-layer" type="git" repository="/projects/database/cache-layer" mark="edf96833f1a441a64191f99f7060a76807b34255" markDate="Thu, 03 Apr 2025 10:00:00 +0200" flags="" cfgPar=""/>
+</packages>

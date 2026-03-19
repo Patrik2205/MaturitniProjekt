@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packages>
+  <global>
+    <usePkgCfgPar>true</usePkgCfgPar>
+    <cfgParamGlobal>--prefix="/opt/smartgrid" --with-project-name=SG --with-machine-name=SNSR</cfgParamGlobal>
+    <prefix>/opt/smartgrid</prefix>
+    <projectName>SG</projectName>
+    <machineName>SNSR</machineName>
+  </global>
+  <package name="libcore" type="git" repository="/projects/core/libcore" mark="d1a223f9bb37bf302d5a93bee9bc8c4f2732a2ea" markDate="Thu, 16 Jan 2025 11:00:00 +0100" flags="" cfgPar=""/>
+  <package name="libconfig" type="git" repository="/projects/core/libconfig" mark="783fa21eca2f13f348e41d800097192210e2d9ae" markDate="Thu, 16 Jan 2025 08:00:00 +0100" flags="" cfgPar=""/>
+  <package name="libutils" type="git" repository="/projects/core/libutils" mark="832f91d567c95b62db8daabc95918cae87a0775a" markDate="Thu, 16 Jan 2025 05:00:00 +0100" flags="" cfgPar=""/>
+  <package name="libnetwork" type="git" repository="/projects/network/libnetwork" mark="74a565daa3438a6797bfaee0ce737d22df6cf34b" markDate="Thu, 16 Jan 2025 02:00:00 +0100" flags="" cfgPar=""/>
+  <package name="libprotocol" type="git" repository="/projects/network/libprotocol" mark="c11bb3ffa61593e46ca3c61b20d71f8cb98733cc" markDate="Wed, 15 Jan 2025 23:00:00 +0100" flags="" cfgPar=""/>
+  <package name="libcrypto" type="git" repository="/projects/security/libcrypto" mark="040702de0cd7815aa04719a4d549c626ff03f08c" markDate="Wed, 15 Jan 2025 20:00:00 +0100" flags="" cfgPar=""/>
+  <package name="libauth" type="git" repository="/projects/security/libauth" mark="69a8a42027646036d3de6267c797b427926612ba" markDate="Wed, 15 Jan 2025 17:00:00 +0100" flags="" cfgPar=""/>
+  <package name="boot-scripts" type="git" repository="/projects/system/boot-scripts" mark="5639841bdc67363f205a67533e5ffa607e1918a7" markDate="Wed, 15 Jan 2025 14:00:00 +0100" flags="" cfgPar=""/>
+  <package name="system-monitor" type="git" repository="/projects/system/system-monitor" mark="d23308b8e46b7116e72a29a9062c55bd3caaa8a7" markDate="Wed, 15 Jan 2025 11:00:00 +0100" flags="" cfgPar=""/>
+  <package name="firmware-updater" type="git" repository="/projects/system/firmware-updater" mark="d74090fd716ebe9a0bf9f927176b7896ab5b3088" markDate="Tue, 11 Feb 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="watchdog" type="git" repository="/projects/system/watchdog" mark="1b081fff2d4e30475cd31310be09bb4aaa596951" markDate="Fri, 14 Feb 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="log-collector" type="git" repository="/projects/system/log-collector" mark="f03080e3065a4ebd8104955b7a9ac202da10940f" markDate="Mon, 17 Feb 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="sensor-driver" type="git" repository="/projects/drivers/sensor-driver" mark="d4f7f810a6f2cfbfddb50a864501d456c76a8575" markDate="Thu, 20 Feb 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="gpio-handler" type="git" repository="/projects/drivers/gpio-handler" mark="8b027209f3e868dcfa377877173a57bae766fd3f" markDate="Sun, 23 Feb 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="adc-reader" type="git" repository="/projects/drivers/adc-reader" mark="c2fb2f06f56d278fbc107561e4f07da079e6ffc1" markDate="Wed, 26 Feb 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="temp-calibrator" type="git" repository="/projects/drivers/temp-calibrator" mark="c20b08342256d4a3a050990d227b0c392791616c" markDate="Sat, 01 Mar 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="mqtt-client" type="git" repository="/projects/communication/mqtt-client" mark="649181c0464bc88dc03ec165df7ab7278312f430" markDate="Tue, 04 Mar 2025 10:00:00 +0100" flags="" cfgPar=""/>
+  <package name="coap-server" type="git" repository="/projects/communication/coap-server" mark="699e34bd6704feaf0e94d51d5e8f6a151ea972f3" markDate="Fri, 07 Mar 2025 10:00:00 +0100" flags="" cfgPar=""/>
+</packages>

@@ -1,0 +1,159 @@
+================================================================================
+GITMA – Návod k instalaci
+Webová platforma pro správu projektů a balíčků
+Patrik Znamenáček, 2025/26
+================================================================================
+
+Požadavky
+---------
+- Node.js v18 nebo novější (https://nodejs.org/)
+- MySQL 8.0 nebo novější (https://dev.mysql.com/downloads/)
+- Git (https://git-scm.com/)
+- Webový prohlížeč (Chrome, Firefox, Edge)
+
+
+1. Stažení projektu
+-------------------
+Stáhněte a rozbalte archiv projektu, nebo naklonujte Git repozitář:
+
+  git clone <adresa-repozitáře>
+  cd webProject-demo
+
+
+2. Nastavení databáze
+---------------------
+a) Přihlaste se do MySQL:
+
+  mysql -u root -p
+
+b) Vytvořte databázi:
+
+  CREATE DATABASE projektdb CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;
+  EXIT;
+
+c) Importujte schéma a ukázková data:
+
+  mysql -u root -p projektdb < database/projektdb.sql
+
+Po importu bude v databázi ukázkový projekt SmartGrid se dvěma verzemi
+(1.0 a 2.0), třemi zařízeními na každé verzi a dvěma uživateli.
+
+
+3. Konfigurace
+--------------
+a) Backend – zkopírujte šablonu a upravte:
+
+  cd webapp-backend
+  cp .env.example .env
+
+Otevřete soubor .env a nastavte:
+
+  PORT=5000
+  DB_HOST=127.0.0.1
+  DB_PORT=3306
+  DB_USER=root
+  DB_PASSWORD=<vaše heslo k MySQL>
+  DB_NAME=projektdb
+  PROJECTS_BASE_PATH=<absolutní cesta k adresáři projektu>/
+
+Příklad PROJECTS_BASE_PATH: /home/user/webProject-demo/
+
+b) Frontend – zkopírujte šablonu:
+
+  cd ../webapp
+  cp .env.example .env
+
+Ověřte, že VITE_API_URL odpovídá portu backendu:
+
+  VITE_API_URL=http://localhost:5000
+
+
+4. Instalace závislostí
+-----------------------
+  cd webapp-backend
+  npm install
+
+  cd ../webapp
+  npm install
+
+
+5. Inicializace ukázkového repozitáře
+-------------------------------------
+Spusťte setup skript, který inicializuje Git repozitář SmartGrid:
+
+  cd ..
+  bash setup.sh
+
+Případně ručně:
+
+  cd smartgrid
+  git init
+  git add .
+  git commit -m "Initial SmartGrid project data"
+  git checkout -b release
+  git checkout master
+
+
+6. Spuštění aplikace
+--------------------
+Otevřete dva terminály:
+
+Terminál 1 – backend:
+  cd webapp-backend
+  node server.js
+
+  Server se spustí na adrese http://localhost:5000
+
+Terminál 2 – frontend:
+  cd webapp
+  npm run dev
+
+  Aplikace se otevře na adrese http://localhost:5173
+
+
+7. Přihlášení
+-------------
+V prohlížeči otevřete http://localhost:5173 a přihlaste se:
+
+  Administrátor:  admin@example.com
+  Vývojář:        dev@example.com
+
+Administrátor má plný přístup ke všem funkcím včetně záložky Správa.
+Vývojář vidí pouze data přiřazená k jeho spravovaným repozitářům.
+
+
+8. Import dat z repozitáře
+--------------------------
+Po přihlášení jako administrátor přejděte do záložky Správa a použijte
+formulář „Specific Import" pro načtení dat z ukázkového SmartGrid projektu.
+Systém zpracuje XML konfigurační soubory a naplní databázi záznamy
+o repozitářích s hash hodnotami.
+
+
+Struktura projektu
+------------------
+webProject-demo/
+├── database/               SQL schéma a ukázková data
+│   └── projektdb.sql       Schéma (7 tabulek) + ukázková data
+├── webapp-backend/         Backend (Node.js + Express)
+│   ├── server.js           Hlavní server s REST API
+│   ├── services/           Služba xmlSyncService
+│   └── utils/              Logování
+├── webapp/                 Frontend (React + TypeScript + Vite)
+│   └── src/
+│       ├── App.tsx         Hlavní komponenta
+│       ├── api.ts          API komunikační vrstva
+│       ├── types.ts        Definice typů
+│       └── components/     UI komponenty
+├── scripts/                Parsovací skripty
+│   └── parseProject.js     Import projektových dat
+├── smartgrid/              Ukázkový Git repozitář
+└── setup.sh                Automatický setup skript
+
+
+Řešení problémů
+---------------
+- „Access denied for user": Zkontrolujte DB_USER a DB_PASSWORD v .env
+- „ECONNREFUSED": Ověřte, že MySQL běží (systemctl status mysql)
+- „Port already in use": Změňte PORT v .env backendu
+- Frontend se nepřipojí k API: Ověřte VITE_API_URL ve webapp/.env

@@ -1,0 +1,11 @@
+#
+# SmartGrid Package Configuration
+#
+# FORMAT:
+# package-<label> = <repository path>:<FLAGS>:<configure params>:<TAG>:<dependencies>:
+#
+
+MACHINE_NAME = SNSR
+
+GROUP_LIST = core system sensors comm
+GROUP_RUN = core system sensors comm

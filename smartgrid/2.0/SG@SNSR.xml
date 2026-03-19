@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packages>
+  <global>
+    <usePkgCfgPar>true</usePkgCfgPar>
+    <cfgParamGlobal>--prefix="/opt/smartgrid" --with-project-name=SG --with-machine-name=SNSR</cfgParamGlobal>
+    <prefix>/opt/smartgrid</prefix>
+    <projectName>SG</projectName>
+    <machineName>SNSR</machineName>
+  </global>
+  <package name="libcore" type="git" repository="/projects/core/libcore" mark="252f4cdd6babab71b2e9bd34bdb0dd287d3266da" markDate="Thu, 16 Jan 2025 08:40:00 +0100" flags="" cfgPar=""/>
+  <package name="libconfig" type="git" repository="/projects/core/libconfig" mark="d15c9032616c56d7b48ebeadc6a551d8f38d85d6" markDate="Thu, 16 Jan 2025 08:38:00 +0100" flags="" cfgPar=""/>
+  <package name="libutils" type="git" repository="/projects/core/libutils" mark="f2de75a0471751bf6b3d243f10a3ef5a262de5a0" markDate="Thu, 16 Jan 2025 08:36:00 +0100" flags="" cfgPar=""/>
+  <package name="libnetwork" type="git" repository="/projects/network/libnetwork" mark="e6fb08d475edea8370672749ff3a06b63c6c534a" markDate="Thu, 16 Jan 2025 08:34:00 +0100" flags="" cfgPar=""/>
+  <package name="libprotocol" type="git" repository="/projects/network/libprotocol" mark="8e606cb15b6fc11142e3992d910036f63119be8d" markDate="Thu, 16 Jan 2025 08:32:00 +0100" flags="" cfgPar=""/>
+  <package name="libcrypto" type="git" repository="/projects/security/libcrypto" mark="82bc5f1e971f34d270e5ea01b0ae9f6c024d0071" markDate="Thu, 16 Jan 2025 08:30:00 +0100" flags="" cfgPar=""/>
+  <package name="libauth" type="git" repository="/projects/security/libauth" mark="4b270446e254b81ecd0c613c8a56a0f56352f280" markDate="Thu, 16 Jan 2025 08:28:00 +0100" flags="" cfgPar=""/>
+  <package name="boot-scripts" type="git" repository="/projects/system/boot-scripts" mark="123" markDate="Thu, 19 Mar 2026 17:22:07 GMT" flags="" cfgPar=""/>
+  <package name="system-monitor" type="git" repository="/projects/system/system-monitor" mark="d2487db2db3baae3cbefb6cb526cb5133ce31eec" markDate="Thu, 16 Jan 2025 08:24:00 +0100" flags="" cfgPar=""/>
+  <package name="firmware-updater" type="git" repository="/projects/system/firmware-updater" mark="e3d9ff0e4e5dc1cf843ca7c93ba58737175adba8" markDate="Thu, 16 Jan 2025 08:22:00 +0100" flags="" cfgPar=""/>
+  <package name="watchdog" type="git" repository="/projects/system/watchdog" mark="c34743fe095decac2e171a154bc09f1fa6c0ec04" markDate="Thu, 16 Jan 2025 09:00:00 +0100" flags="" cfgPar=""/>
+  <package name="log-collector" type="git" repository="/projects/system/log-collector" mark="efbbcb7bf4d672fc6cc29e2a9351986be34be0b7" markDate="Thu, 16 Jan 2025 08:58:00 +0100" flags="" cfgPar=""/>
+  <package name="sensor-driver" type="git" repository="/projects/drivers/sensor-driver" mark="072b4dc6ab4d85cd7300c4ff8c67ae5d6a9d307f" markDate="Thu, 16 Jan 2025 08:56:00 +0100" flags="" cfgPar=""/>
+  <package name="gpio-handler" type="git" repository="/projects/drivers/gpio-handler" mark="c1417c3a5eb1f9021423e1f58a8751f4d3d41603" markDate="Thu, 16 Jan 2025 08:54:00 +0100" flags="" cfgPar=""/>
+  <package name="adc-reader" type="git" repository="/projects/drivers/adc-reader" mark="9adff08cd5a44318969745c4da23faaf3ae46f0a" markDate="Thu, 16 Jan 2025 08:52:00 +0100" flags="" cfgPar=""/>
+  <package name="temp-calibrator" type="git" repository="/projects/drivers/temp-calibrator" mark="079284c1c5177856ad1226637399ccfe58b4eb00" markDate="Thu, 16 Jan 2025 08:50:00 +0100" flags="" cfgPar=""/>
+  <package name="mqtt-client" type="git" repository="/projects/communication/mqtt-client" mark="9862b76c529ed599382748f155f75c5ab76f0061" markDate="Thu, 16 Jan 2025 08:48:00 +0100" flags="" cfgPar=""/>
+  <package name="coap-server" type="git" repository="/projects/communication/coap-server" mark="8218461935555f2a6f84c108fcdcfc1fbb978c99" markDate="Thu, 16 Jan 2025 08:46:00 +0100" flags="" cfgPar=""/>
+  <package name="http-gateway" type="git" repository="/projects/communication/http-gateway" mark="c96eccb6f30f5eb8ad7b845f5c7ef3b4a4fe0aba" markDate="Thu, 16 Jan 2025 08:44:00 +0100" flags="" cfgPar=""/>
+  <package name="edge-compute" type="git" repository="/projects/applications/edge-compute" mark="5cf89e5e2759a2d1547ce39ba29abae6fc087728" markDate="Thu, 16 Jan 2025 08:42:00 +0100" flags="" cfgPar=""/>
+</packages>
